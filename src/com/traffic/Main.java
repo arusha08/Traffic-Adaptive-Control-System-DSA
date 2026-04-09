@@ -185,7 +185,7 @@ public class Main {
         graph.updateCongestion(1);
 
         ShortestPath congested = graph.dijkstra(0, 3);
-        System.out.printf("  City Center → East Hub (with North Gate congested):%n");
+        System.out.printf("  City Center:East Lane (with North Gate congested):%n");
         System.out.printf("  Path : %s%n", congested.format(graph));
         System.out.println("  (Dijkstra now avoids North Gate — routes via West End)");
 
